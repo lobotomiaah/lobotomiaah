@@ -67,6 +67,20 @@ systems and learning how computers work.
 
 ### Courses & Certificates
 
+### Courses & Certificates
+
+<div align="center">
+
+  <a href="https://www.credly.com/badges/dfa7847f-e455-44aa-96b1-83bae0704309/public_url">
+    <img src="https://img.shields.io/badge/Linux_Unhatched-6ABF4B?style=for-the-badge&logo=cisco&logoColor=white" alt="Linux Unhatched"/>
+  </a>
+
+  <a href="https://www.credly.com/badges/f8e5dea9-bd1b-4626-91b2-915362baf764/public_url">
+    <img src="https://img.shields.io/badge/Introduction_to_Cybersecurity-6ABF4B?style=for-the-badge&logo=cisco&logoColor=white" alt="Introduction to Cybersecurity"/>
+  </a>
+
+</div>
+
 | Course | Institution | Completion |
 | --- | --- | --- |
 | Linux Unhatched | Cisco Networking Academy / NDG | Dec 2026 |
