@@ -70,6 +70,7 @@ systems and learning how computers work.
 | Course | Institution | Completion |
 | --- | --- | --- |
 | Linux Unhatched | Cisco Networking Academy / NDG | Dec 2026 |
+| Introduction to Cybersecurity | Cisco Networking Academy | Dec 2026 |
 
 ---
 
