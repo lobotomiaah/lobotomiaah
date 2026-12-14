@@ -62,7 +62,7 @@ systems and learning how computers work.
 | Project | Description | Technologies |
 | --- | --- | --- |
 | [PersonaBot](https://github.com/lobotomiaah/PersonaBot) | Discord RPG bot inspired by the Persona series | Java, JDA, SQLite |
-
+| [Nippon Hakken](https://github.com/lobotomiaah/NipponHaken) | Full-stack Japanese culture blog with an authenticated content management system and cloud image storage | JavaScript, Node.js, Express, PostgreSQL, Vercel |
 ---
 
 ### Courses & Certificates
